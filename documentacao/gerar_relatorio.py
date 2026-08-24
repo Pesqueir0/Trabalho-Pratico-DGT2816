@@ -137,6 +137,7 @@ story += [
         [p("Aluno(a)", "DomaHeading2"), p(ALUNO)],
         [p("Matrícula", "DomaHeading2"), p(MATRICULA)],
         [p("Data", "DomaHeading2"), p(DATA)],
+        [p("Repositório", "DomaHeading2"), p('<link href="https://github.com/Pesqueir0/Trabalho-Pratico-DGT2816">github.com/Pesqueir0/Trabalho-Pratico-DGT2816</link>')],
     ], colWidths=[3.2 * cm, 11.5 * cm], style=TableStyle([
         ("BACKGROUND", (0, 0), (0, -1), LIGHT_TEAL),
         ("GRID", (0, 0), (-1, -1), 0.4, colors.HexColor("#B8C8D5")),
@@ -289,7 +290,7 @@ story += [
     ])),
     p("10. Conclusão", "DomaHeading"),
     p("O Doma Assistente cumpre a proposta de criar uma solução inclusiva para Wear OS. A tela de entrada personalizada torna o acesso mais claro, enquanto a combinação de feedback visual, voz e vibração reduz a dependência de um único sentido e permite que mensagens, instruções e alertas sejam recebidos no pulso. A detecção dinâmica de áudio e os atalhos de configuração tornam a solução adequada tanto a alto-falantes integrados quanto a fones Bluetooth."),
-    p("O projeto está organizado para abertura direta no Android Studio, inclui o Gradle Wrapper e pode ser versionado integralmente em um repositório Git, juntamente com este documento."),
+    p("O projeto está organizado para abertura direta no Android Studio, inclui o Gradle Wrapper e está publicado com este documento em um repositório Git público: github.com/Pesqueir0/Trabalho-Pratico-DGT2816."),
     p("11. Referências técnicas", "DomaHeading"),
     bullet("Android Developers — AudioDeviceInfo: developer.android.com/reference/android/media/AudioDeviceInfo"),
     bullet("Android Developers — AudioManager: developer.android.com/reference/android/media/AudioManager"),
