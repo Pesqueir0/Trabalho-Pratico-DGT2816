@@ -2,7 +2,7 @@ plugins {
     id 'com.android.application'
 }
 
-layout.buildDirectory = file("${rootDir}/out/app")
+layout.buildDirectory = file("${rootDir}/build-output/app")
 
 android {
     namespace = 'br.com.doma.assistente'

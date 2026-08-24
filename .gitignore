@@ -8,6 +8,7 @@ captures/
 .cxx/
 app/build/
 out/
+build-output/
 *.apk
 *.aab
 /documentacao/capturas/funcoes.png

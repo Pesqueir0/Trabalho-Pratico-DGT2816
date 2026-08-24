@@ -241,7 +241,7 @@ story += [
     p("Tratamento de limitações", "DomaHeading2"),
     p("Caso o relógio não tenha reconhecedor de fala, voz em português ou saída de áudio, o aplicativo informa a indisponibilidade e permanece utilizável pelas opções visuais. Esse tratamento é importante porque os recursos variam entre emuladores e modelos de relógio."),
     p("7. Interface e acessibilidade", "DomaHeading"),
-    p("A interface usa fundo escuro, texto claro, verde para estados disponíveis e vermelho para indisponíveis. Os botões têm altura de 48 dp e formato arredondado. O alerta utiliza cor laranja para se diferenciar das ações comuns. Todo o conteúdo está em uma área rolável, evitando perda de funções em telas redondas."),
+    p("A interface usa a foto personalizada do cachorro como fundo, com tratamento escuro para preservar a legibilidade. O texto claro, o verde para estados disponíveis e o vermelho para indisponíveis mantêm alto contraste. Os botões têm altura de 48 dp e formato arredondado. O alerta utiliza cor laranja para se diferenciar das ações comuns. Todo o conteúdo está em uma área rolável, evitando perda de funções em telas redondas."),
     PageBreak(),
 ]
 

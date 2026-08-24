@@ -15,6 +15,7 @@ Aplicativo Wear OS desenvolvido para o trabalho prático da disciplina **DGT2816
 - Alerta de segurança falado, acompanhado de vibração.
 - Leitura automática e opcional de novas notificações com `NotificationListenerService`.
 - Interface rolável, com contraste alto e controles grandes para telas redondas.
+- Fundo fotográfico personalizado com a imagem do cachorro e camada de contraste para manter a legibilidade.
 
 ## Requisitos técnicos
 
@@ -42,7 +43,7 @@ O wrapper do Gradle está incluído. Também é possível compilar no terminal d
 .\gradlew.bat assembleDebug
 ```
 
-O APK de depuração será gerado em `out/app/outputs/apk/debug/app-debug.apk`.
+O APK de depuração será gerado em `build-output/app/outputs/apk/debug/app-debug.apk`.
 
 ## Como usar
 
