@@ -16,6 +16,7 @@ Aplicativo Wear OS desenvolvido para o trabalho prático da disciplina **DGT2816
 - Leitura automática e opcional de novas notificações com `NotificationListenerService`.
 - Interface rolável, com contraste alto e controles grandes para telas redondas.
 - Fundo fotográfico personalizado com a imagem do cachorro e camada de contraste para manter a legibilidade.
+- Tela de entrada com a foto do cachorro e ação “Desbloquear”, seguida pela tela do Doma Assistente.
 
 ## Requisitos técnicos
 
@@ -47,6 +48,7 @@ No terminal, o APK de depuração será gerado em `build-cli/app/outputs/apk/deb
 
 ## Como usar
 
+- **Desbloquear:** na primeira tela, toque na foto ou no botão para entrar no Doma Assistente.
 - **Ouvir mensagem:** lê a mensagem armazenada no relógio.
 - **Comando de voz:** na primeira vez, autorize o microfone. Exemplos:
   - “ler mensagem”;

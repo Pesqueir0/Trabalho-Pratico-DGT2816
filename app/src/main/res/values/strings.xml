@@ -18,4 +18,8 @@
     <string name="toggle_notifications">Alternar leitura automática</string>
     <string name="audio_content_description">Estado atual das saídas de áudio</string>
     <string name="message_format">Mensagem: %1$s</string>
+    <string name="unlock_title">Doma Assistente</string>
+    <string name="unlock_message">Assistência e segurança no seu pulso</string>
+    <string name="unlock_button">Desbloquear</string>
+    <string name="dog_photo_description">Foto do cachorro na tela de entrada</string>
 </resources>

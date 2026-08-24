@@ -7,7 +7,9 @@ plugins {
 def invokedFromIde = providers.gradleProperty('android.injected.invoked.from.ide')
         .map { it.toBoolean() }
         .getOrElse(false)
-layout.buildDirectory = file("${rootDir}/${invokedFromIde ? 'build-ide' : 'build-cli'}/app")
+def defaultBuildRoot = invokedFromIde ? 'build-ide' : 'build-cli'
+def selectedBuildRoot = providers.gradleProperty('doma.buildRoot').getOrElse(defaultBuildRoot)
+layout.buildDirectory = file("${rootDir}/${selectedBuildRoot}/app")
 
 android {
     namespace = 'br.com.doma.assistente'

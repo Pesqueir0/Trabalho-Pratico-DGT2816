@@ -33,6 +33,11 @@
 
         <activity
             android:name=".MainActivity"
+            android:exported="false"
+            android:taskAffinity="" />
+
+        <activity
+            android:name=".UnlockActivity"
             android:exported="true"
             android:taskAffinity="">
             <intent-filter>
