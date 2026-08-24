@@ -2,7 +2,12 @@ plugins {
     id 'com.android.application'
 }
 
-layout.buildDirectory = file("${rootDir}/build-output/app")
+// O Android Studio e o terminal usam pastas diferentes para impedir que
+// processos do Windows bloqueiem os mesmos artefatos durante a recompilação.
+def invokedFromIde = providers.gradleProperty('android.injected.invoked.from.ide')
+        .map { it.toBoolean() }
+        .getOrElse(false)
+layout.buildDirectory = file("${rootDir}/${invokedFromIde ? 'build-ide' : 'build-cli'}/app")
 
 android {
     namespace = 'br.com.doma.assistente'

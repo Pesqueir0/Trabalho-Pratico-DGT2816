@@ -43,7 +43,7 @@ O wrapper do Gradle está incluído. Também é possível compilar no terminal d
 .\gradlew.bat assembleDebug
 ```
 
-O APK de depuração será gerado em `build-output/app/outputs/apk/debug/app-debug.apk`.
+No terminal, o APK de depuração será gerado em `build-cli/app/outputs/apk/debug/app-debug.apk`. O Android Studio mantém seus artefatos separadamente em `build-ide/`, evitando bloqueios de arquivos entre a IDE e o terminal.
 
 ## Como usar
 
