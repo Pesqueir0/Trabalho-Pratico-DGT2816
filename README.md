@@ -85,13 +85,11 @@ Resultado: compilação concluída, APK gerado e Android Lint sem erros.
 
 ## Entrega pelo Git
 
-Antes de publicar, preencha `ALUNO` e `MATRICULA` no começo de `documentacao/gerar_relatorio.py` e execute `python documentacao/gerar_relatorio.py` para atualizar o PDF. Depois, crie um repositório na plataforma escolhida e execute, na raiz do projeto:
+O repositório Git local já foi criado na branch `main`, com um commit inicial. Antes de publicar, preencha `ALUNO` e `MATRICULA` no começo de `documentacao/gerar_relatorio.py`, execute `python documentacao/gerar_relatorio.py` para atualizar o PDF e faça um novo commit. Depois, crie um repositório remoto na plataforma escolhida e execute, na raiz do projeto:
 
 ```powershell
-git init
 git add .
-git commit -m "Entrega do trabalho prático DGT2816"
-git branch -M main
+git commit -m "Preencher identificação do aluno"
 git remote add origin URL_DO_SEU_REPOSITORIO
 git push -u origin main
 ```
