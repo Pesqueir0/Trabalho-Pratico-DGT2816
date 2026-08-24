@@ -2,14 +2,9 @@ plugins {
     id 'com.android.application'
 }
 
-// O Android Studio e o terminal usam pastas diferentes para impedir que
-// processos do Windows bloqueiem os mesmos artefatos durante a recompilação.
-def invokedFromIde = providers.gradleProperty('android.injected.invoked.from.ide')
-        .map { it.toBoolean() }
-        .getOrElse(false)
-def defaultBuildRoot = invokedFromIde ? 'build-ide' : 'build-cli'
-def selectedBuildRoot = providers.gradleProperty('doma.buildRoot').getOrElse(defaultBuildRoot)
-layout.buildDirectory = file("${rootDir}/${selectedBuildRoot}/app")
+// Pasta final exclusiva do Android Studio. Não reutiliza os diretórios
+// temporários de verificação que podem permanecer bloqueados no Windows.
+layout.buildDirectory = file("${rootDir}/build-android-studio/app")
 
 android {
     namespace = 'br.com.doma.assistente'

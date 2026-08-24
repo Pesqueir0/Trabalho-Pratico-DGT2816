@@ -13,6 +13,7 @@ build-output/
 build-ide/
 build-cli/
 build-verify*/
+build-android-studio/
 *.apk
 *.aab
 /documentacao/capturas/funcoes.png
