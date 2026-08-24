@@ -1,0 +1,13 @@
+<resources>
+    <color name="background">#08131F</color>
+    <color name="surface">#122437</color>
+    <color name="surface_pressed">#1D3A54</color>
+    <color name="primary">#53D6C7</color>
+    <color name="primary_dark">#183E45</color>
+    <color name="alert">#FFB36B</color>
+    <color name="alert_dark">#55331D</color>
+    <color name="text_primary">#F4F8FA</color>
+    <color name="text_secondary">#B8C8D5</color>
+    <color name="status_ok">#7FE0A3</color>
+    <color name="status_off">#FF9A96</color>
+</resources>

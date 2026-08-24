@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Doma Assistente</string>
+    <string name="app_subtitle">Acessibilidade e segurança no pulso</string>
+    <string name="audio_title">Saídas de áudio</string>
+    <string name="speaker_available">Alto-falante disponível</string>
+    <string name="speaker_unavailable">Sem alto-falante</string>
+    <string name="bluetooth_connected">Bluetooth conectado</string>
+    <string name="bluetooth_disconnected">Bluetooth desconectado</string>
+    <string name="last_message">Mensagem: Reunião da equipe às 14 horas, na sala principal.</string>
+    <string name="speak_message">Ouvir mensagem</string>
+    <string name="voice_command">Comando de voz</string>
+    <string name="safety_alert">Alerta de segurança</string>
+    <string name="instructions">Ouvir instruções</string>
+    <string name="bluetooth_settings">Conectar Bluetooth</string>
+    <string name="notification_access">Acesso às notificações</string>
+    <string name="notification_reading_on">Leitura automática ativada</string>
+    <string name="notification_reading_off">Leitura automática desativada</string>
+    <string name="toggle_notifications">Alternar leitura automática</string>
+    <string name="audio_content_description">Estado atual das saídas de áudio</string>
+    <string name="message_format">Mensagem: %1$s</string>
+</resources>

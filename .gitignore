@@ -1,0 +1,14 @@
+*.iml
+.gradle/
+.idea/
+local.properties
+build/
+captures/
+.externalNativeBuild/
+.cxx/
+app/build/
+out/
+*.apk
+*.aab
+/documentacao/capturas/funcoes.png
+/documentacao/capturas/notificacoes.png

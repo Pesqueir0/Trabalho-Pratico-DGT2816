@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/mainScroll"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:scrollbars="none">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:paddingStart="24dp"
+        android:paddingTop="18dp"
+        android:paddingEnd="24dp"
+        android:paddingBottom="28dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="sans-medium"
+            android:text="@string/app_name"
+            android:textColor="@color/primary"
+            android:textSize="20sp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:gravity="center"
+            android:text="@string/app_subtitle"
+            android:textColor="@color/text_secondary"
+            android:textSize="11sp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:fontFamily="sans-medium"
+            android:text="@string/audio_title"
+            android:textColor="@color/text_primary"
+            android:textSize="13sp" />
+
+        <TextView
+            android:id="@+id/speakerStatus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:contentDescription="@string/audio_content_description"
+            android:text="@string/speaker_unavailable"
+            android:textColor="@color/status_off"
+            android:textSize="12sp" />
+
+        <TextView
+            android:id="@+id/bluetoothStatus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="3dp"
+            android:text="@string/bluetooth_disconnected"
+            android:textColor="@color/status_off"
+            android:textSize="12sp" />
+
+        <TextView
+            android:id="@+id/messageText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:gravity="center"
+            android:maxLines="3"
+            android:text="@string/last_message"
+            android:textColor="@color/text_secondary"
+            android:textSize="12sp" />
+
+        <Button
+            android:id="@+id/speakMessageButton"
+            style="@style/DomaButton"
+            android:text="@string/speak_message" />
+
+        <Button
+            android:id="@+id/voiceCommandButton"
+            style="@style/DomaButton"
+            android:text="@string/voice_command" />
+
+        <Button
+            android:id="@+id/alertButton"
+            style="@style/DomaButton.Alert"
+            android:text="@string/safety_alert" />
+
+        <Button
+            android:id="@+id/instructionsButton"
+            style="@style/DomaButton"
+            android:text="@string/instructions" />
+
+        <Button
+            android:id="@+id/bluetoothButton"
+            style="@style/DomaButton"
+            android:text="@string/bluetooth_settings" />
+
+        <Button
+            android:id="@+id/notificationAccessButton"
+            style="@style/DomaButton"
+            android:text="@string/notification_access" />
+
+        <Button
+            android:id="@+id/notificationToggleButton"
+            style="@style/DomaButton"
+            android:text="@string/toggle_notifications" />
+
+        <TextView
+            android:id="@+id/notificationStatus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="7dp"
+            android:text="@string/notification_reading_off"
+            android:textColor="@color/status_off"
+            android:textSize="11sp" />
+    </LinearLayout>
+</ScrollView>
