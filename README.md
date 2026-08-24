@@ -67,6 +67,7 @@ Alguns emuladores não trazem um mecanismo de reconhecimento de voz ou uma voz e
 ## Estrutura do projeto
 
 - `MainActivity.java`: tela, permissões e coordenação das ações.
+- `UnlockActivity.java`: tela inicial com a foto do cachorro e navegação para o assistente.
 - `AudioHelper.java`: enumeração e monitoramento dinâmico das saídas de áudio.
 - `SpeechHelper.java`: síntese de voz em português.
 - `CommandInterpreter.java`: interpretação determinística dos comandos falados.

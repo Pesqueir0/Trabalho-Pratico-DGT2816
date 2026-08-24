@@ -199,6 +199,7 @@ story += [
 
 architecture = [
     [p("Componente", "DomaHeading2"), p("Responsabilidade", "DomaHeading2")],
+    [p("UnlockActivity"), p("Apresenta a tela de entrada com a foto personalizada do cachorro e libera o acesso ao assistente após a ação do usuário.")],
     [p("MainActivity"), p("Exibe a interface, solicita a permissão do microfone e coordena mensagens, alertas, comandos e atalhos de configuração.")],
     [p("AudioHelper"), p("Usa AudioManager.getDevices() para enumerar saídas e AudioDeviceCallback para detectar mudanças em tempo real.")],
     [p("SpeechHelper"), p("Inicializa TextToSpeech em português do Brasil e controla a fila de falas.")],
@@ -230,7 +231,7 @@ story += [
 # Funcionalidades e fluxo
 story += [
     p("6. Fluxo de uso", "DomaHeading"),
-    p("Ao iniciar, o aplicativo enumera as saídas de áudio disponíveis e mostra o estado do alto-falante e do Bluetooth. O usuário pode ouvir a mensagem armazenada, ditar uma nova mensagem, reproduzir instruções, disparar um alerta ou abrir as configurações Bluetooth."),
+    p("Ao iniciar, o aplicativo apresenta uma tela de entrada com a foto personalizada do cachorro. O usuário toca na foto ou no botão Desbloquear para acessar o Doma Assistente. Em seguida, o aplicativo enumera as saídas de áudio disponíveis e mostra o estado do alto-falante e do Bluetooth. O usuário pode ouvir a mensagem armazenada, ditar uma nova mensagem, reproduzir instruções, disparar um alerta ou abrir as configurações Bluetooth."),
     p("Comandos reconhecidos", "DomaHeading2"),
     bullet("“Ler mensagem” ou “ouvir mensagem”: reproduz a mensagem atual."),
     bullet("“Ditar mensagem reunião às quinze horas”: salva e lê a nova mensagem."),
@@ -241,14 +242,14 @@ story += [
     p("Tratamento de limitações", "DomaHeading2"),
     p("Caso o relógio não tenha reconhecedor de fala, voz em português ou saída de áudio, o aplicativo informa a indisponibilidade e permanece utilizável pelas opções visuais. Esse tratamento é importante porque os recursos variam entre emuladores e modelos de relógio."),
     p("7. Interface e acessibilidade", "DomaHeading"),
-    p("A interface usa a foto personalizada do cachorro como fundo, com tratamento escuro para preservar a legibilidade. O texto claro, o verde para estados disponíveis e o vermelho para indisponíveis mantêm alto contraste. Os botões têm altura de 48 dp e formato arredondado. O alerta utiliza cor laranja para se diferenciar das ações comuns. Todo o conteúdo está em uma área rolável, evitando perda de funções em telas redondas."),
+    p("A tela de entrada usa a foto personalizada do cachorro com uma camada escura em degradê, preservando a imagem e a legibilidade do botão. Após o desbloqueio, a tela funcional utiliza fundo sólido, texto claro, verde para estados disponíveis e vermelho para indisponíveis. Os botões têm altura de 48 dp e formato arredondado. O alerta utiliza cor laranja para se diferenciar das ações comuns. O conteúdo usa margens seguras e área rolável para evitar cortes em telas redondas."),
     PageBreak(),
 ]
 
 # Capturas reais
 story += [
     p("8. Evidências de execução", "DomaHeading"),
-    p("As capturas abaixo foram obtidas após instalar o APK em um emulador Wear OS Small Round, Wear OS 3/API 30. Elas representam a execução real do projeto compilado, e não um mockup."),
+    p("As capturas abaixo foram obtidas após instalar o APK em um emulador Wear OS Small Round, Wear OS 3/API 30. Elas registram a validação funcional realizada durante o desenvolvimento. Na versão final, a foto foi movida para uma tela de entrada própria e a tela funcional passou a usar fundo sólido e margens seguras."),
     screenshot("tela-principal.png", "Figura 1 — Tela inicial com detecção do alto-falante e estado do Bluetooth."),
     Spacer(1, 0.35 * cm),
     screenshot("seguranca.png", "Figura 2 — Mensagem, comando de voz e acesso ao alerta de segurança."),
@@ -271,7 +272,7 @@ tests = [
     [p("Gradle assembleDebug"), p("Concluído com sucesso; APK de depuração gerado.")],
     [p("Android Lint"), p("Concluído sem erros bloqueantes.")],
     [p("Instalação via ADB"), p("APK instalado com sucesso no emulador Wear OS 3/API 30.")],
-    [p("Inicialização"), p("MainActivity confirmada como atividade em primeiro plano.")],
+    [p("Inicialização"), p("Fluxo configurado com UnlockActivity como tela inicial e navegação explícita para MainActivity.")],
     [p("Renderização"), p("Interface rolável exibida corretamente no perfil Small Round.")],
 ]
 story += [
@@ -287,7 +288,7 @@ story += [
         ("BOTTOMPADDING", (0, 0), (-1, -1), 6),
     ])),
     p("10. Conclusão", "DomaHeading"),
-    p("O Doma Assistente cumpre a proposta de criar uma solução inclusiva para Wear OS. A combinação de feedback visual, voz e vibração reduz a dependência de um único sentido e permite que mensagens, instruções e alertas sejam recebidos no pulso. A detecção dinâmica de áudio e os atalhos de configuração tornam a solução adequada tanto a alto-falantes integrados quanto a fones Bluetooth."),
+    p("O Doma Assistente cumpre a proposta de criar uma solução inclusiva para Wear OS. A tela de entrada personalizada torna o acesso mais claro, enquanto a combinação de feedback visual, voz e vibração reduz a dependência de um único sentido e permite que mensagens, instruções e alertas sejam recebidos no pulso. A detecção dinâmica de áudio e os atalhos de configuração tornam a solução adequada tanto a alto-falantes integrados quanto a fones Bluetooth."),
     p("O projeto está organizado para abertura direta no Android Studio, inclui o Gradle Wrapper e pode ser versionado integralmente em um repositório Git, juntamente com este documento."),
     p("11. Referências técnicas", "DomaHeading"),
     bullet("Android Developers — AudioDeviceInfo: developer.android.com/reference/android/media/AudioDeviceInfo"),
